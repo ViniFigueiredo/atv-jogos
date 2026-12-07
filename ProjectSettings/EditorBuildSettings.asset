@@ -8,5 +8,32 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/JointsAndEffectors2D.unity
+    guid: 257c89b7d50f508178121f1a71a807c1
+  - enabled: 1
+    path: Assets/Scenes/01_HingeJoint2D.unity
+    guid: 7ba3350a634620b07849ad0988ac7450
+  - enabled: 1
+    path: Assets/Scenes/02_SpringJoint2D.unity
+    guid: 9e6e9dba3457b7ffbb6e9fcea2ecf2af
+  - enabled: 1
+    path: Assets/Scenes/03_DistanceJoint2D.unity
+    guid: 8efc8c7833200fd61a59bf9494ac64c3
+  - enabled: 1
+    path: Assets/Scenes/04_SliderJoint2D.unity
+    guid: 7389aa8c4267a85d79b85950307cfc47
+  - enabled: 1
+    path: Assets/Scenes/05_AreaEffector2D.unity
+    guid: c82057486fa2ad6e6b59e3610c9d528c
+  - enabled: 1
+    path: Assets/Scenes/06_SurfaceEffector2D.unity
+    guid: 19b90d0bef930a97a8205eae0df73640
+  - enabled: 1
+    path: Assets/Scenes/07_PointEffector2D.unity
+    guid: 4d887a5029e07fd41b3a8930694af1a2
+  - enabled: 1
+    path: Assets/Scenes/08_BuoyancyEffector2D.unity
+    guid: cc84b86e216b41c9697e416571ee9b97
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -5,10 +5,6 @@ using UnityEngine.InputSystem;
 
 namespace QuadradoNoQuadrado
 {
-    /// <summary>
-    /// Controla o movimento do quadrado interno com WASD ou setas direcionais,
-    /// mantendo-o sempre dentro dos limites do quadrado externo.
-    /// </summary>
     public class PlayerSquareMovement : MonoBehaviour
     {
         [Header("Movimento")]
@@ -50,9 +46,6 @@ namespace QuadradoNoQuadrado
             ApplyMovement(input, Time.deltaTime);
         }
 
-        /// <summary>
-        /// Aplica o deslocamento com base no vetor de entrada e restringe a posição ao quadrado externo.
-        /// </summary>
         public void ApplyMovement(Vector2 input, float deltaTime)
         {
             if (normalizeDiagonal && input.sqrMagnitude > 1f)
