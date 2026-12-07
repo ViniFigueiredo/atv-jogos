@@ -1,5 +1,6 @@
 # atv-jogos
 
-<video src="./demo.mp4" controls width="100%"></video>
+![Demonstração](./demo.webp)
 
-[demo.mp4](./demo.mp4)
+[Baixar vídeo completo (demo.mp4)](./demo.mp4)
+
